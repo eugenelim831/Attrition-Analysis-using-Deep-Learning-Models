@@ -1,2 +1,2 @@
 # Attrition-Analysis-using-Deep-Learning-Models
-Finding attrition rates with Nueral Networks. Incorporating techniques such as Data Cleaning, Topology Selection, Grid Search, Hyperparameter Tuning and Bias Checks via Target Class Group Analysis. 
+Finding attrition rates with neural networks. Incorporating techniques such as data cleaning, topology selection, grid search, hyperparameter tuning, and bias checks via target class group analysis. The project covers the full pipeline from exploratory data analysis to model evaluation and fairness assessment, with the goal of not only predicting attrition risk but also understanding which factors drive employees to leave.
